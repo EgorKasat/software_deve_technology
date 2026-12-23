@@ -5,4 +5,4 @@
 ## [Presentations2](presrnt/BashVLinux.pptx)
 
 # Презентация 3 Тестовое покрытие, Тестовый сценарий, тестовый пакет. Меры и метрики
-## [Presentations3](presrnt/Снимок%20экрана%202026-12-23%20121917.png)
+## [Presentations3](presrnt/TestovoePock.pptx)
